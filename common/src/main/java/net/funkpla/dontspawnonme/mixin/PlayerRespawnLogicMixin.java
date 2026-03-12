@@ -21,7 +21,7 @@ public class PlayerRespawnLogicMixin {
   @Unique
   private static final TagKey<Block> unspawnableBlocks =
       TagKey.create(
-          BuiltInRegistries.BLOCK.key(), new ResourceLocation(Constants.MOD_ID, "unspawnable"));
+          BuiltInRegistries.BLOCK.key(), ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, "unspawnable"));
 
   @Inject(
       method = "getOverworldRespawnPos",

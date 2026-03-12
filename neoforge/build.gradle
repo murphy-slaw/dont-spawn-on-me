@@ -34,6 +34,12 @@ neoForge {
             sourceSet sourceSets.main
         }
     }
+    repositories {
+        maven { url "https://maven.shedaniel.me/" }
+    }
+    dependencies {
+        api "me.shedaniel.cloth:cloth-config-neoforge:${cloth_config_version}"
+    }
 }
 
 sourceSets.main.resources { srcDir 'src/generated/resources' }
