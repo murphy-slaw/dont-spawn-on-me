@@ -1,6 +1,6 @@
-package net.funkpla.examplemod.platform;
+package net.funkpla.dontspawnonme.platform;
 
-import net.funkpla.examplemod.platform.services.IPlatformHelper;
+import net.funkpla.dontspawnonme.platform.services.IPlatformHelper;
 import net.fabricmc.loader.api.FabricLoader;
 
 public class FabricPlatformHelper implements IPlatformHelper {

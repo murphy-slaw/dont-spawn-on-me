@@ -1,11 +1,11 @@
-package net.funkpla.examplemod;
+package net.funkpla.dontspawnonme;
 
 import net.minecraftforge.fml.common.Mod;
 
 @Mod(Constants.MOD_ID)
-public class ExampleMod {
+public class DontSpawnOnMeMod {
     
-    public ExampleMod() {
+    public DontSpawnOnMeMod() {
     
         // This method is invoked by the Forge mod loader when it is ready
         // to load your mod. You can access Forge and Common code in this
