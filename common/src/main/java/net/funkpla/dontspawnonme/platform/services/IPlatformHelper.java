@@ -1,4 +1,4 @@
-package net.funkpla.examplemod.platform.services;
+package net.funkpla.dontspawnonme.platform.services;
 
 public interface IPlatformHelper {
 

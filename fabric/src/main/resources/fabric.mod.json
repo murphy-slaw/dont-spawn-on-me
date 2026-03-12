@@ -1,6 +1,6 @@
 {
     "schemaVersion": 1,
-    "id": "examplemod",
+    "id": "dontspawnonme",
     "version": "${version}",
     "name": "${mod_name}",
     "description": "${description}",
@@ -8,14 +8,14 @@
         "${mod_author}"
     ],
     "contact": {
-        "sources": "https://github.com/murphy_slaw/examplemod"
+        "sources": "https://github.com/murphy_slaw/dont-spawn-on-me"
     },
     "license": "${license}",
     "icon": "${mod_id}.png",
     "environment": "*",
     "entrypoints": {
         "main": [
-            "net.funkpla.examplemod.ExampleMod"
+            "net.funkpla.dontspawnonme.DontSpawnOnMeMod"
         ]
     },
     "mixins": [
@@ -29,7 +29,6 @@
         "java": ">=17"
     },
     "suggests": {
-        "another-mod": "*"
     }
 }
   

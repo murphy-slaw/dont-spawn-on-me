@@ -1,6 +1,6 @@
-package net.funkpla.examplemod.platform;
+package net.funkpla.dontspawnonme.platform;
 
-import net.funkpla.examplemod.platform.services.IPlatformHelper;
+import net.funkpla.dontspawnonme.platform.services.IPlatformHelper;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.loading.FMLLoader;
 
