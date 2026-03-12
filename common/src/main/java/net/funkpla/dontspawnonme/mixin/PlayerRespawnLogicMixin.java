@@ -36,7 +36,7 @@ public class PlayerRespawnLogicMixin {
       int x,
       int z,
       CallbackInfoReturnable<BlockPos> cir,
-      @Local(name = "blockstate") BlockState blockState) {
+      @Local BlockState blockState) {
     if (blockState.is(unspawnableBlocks)) {
       cir.setReturnValue(null);
     }
